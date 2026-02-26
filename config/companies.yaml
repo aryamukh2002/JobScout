@@ -1,0 +1,34 @@
+# companies.yaml
+# Add companies here. Supported board types: greenhouse, lever, workday, custom
+#
+# For Greenhouse:  just set type: greenhouse and the slug
+# For Lever:       just set type: lever and the slug
+# For anything else: set type: custom and provide the full url + optional css selectors
+
+companies:
+
+  - name: Stripe
+    type: greenhouse
+    slug: stripe
+
+  - name: Notion
+    type: greenhouse
+    slug: notion
+
+  - name: Linear
+    type: lever
+    slug: linear
+
+  - name: Figma
+    type: greenhouse
+    slug: figma
+
+  # ── Custom example (scrape a raw careers page) ──────────
+  # - name: SomeStartup
+  #   type: custom
+  #   url: https://www.somestartup.com/careers
+  #   selectors:
+  #     job_container: "div.job-listing"
+  #     title: "h3.job-title"
+  #     link: "a"
+  #     description: "p.job-desc"

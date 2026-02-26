@@ -1,0 +1,24 @@
+# Sensitive
+.env
+
+# Resume (personal data)
+data/resume.pdf
+
+# Database (generated, can be large)
+data/jobs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+
+# VS Code
+.vscode/
+
+# Compiled files
+*.cpython-*.pyc

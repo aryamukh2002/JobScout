@@ -1,0 +1,16 @@
+requests==2.31.0
+beautifulsoup4==4.12.2
+selenium==4.18.1
+webdriver-manager==4.0.1
+playwright==1.42.0
+apscheduler==3.10.4
+sentence-transformers==2.5.1
+numpy==1.26.4
+python-dotenv==1.0.1
+sqlalchemy==2.0.28
+openai==1.12.0
+anthropic==0.19.1
+PyPDF2==3.0.1
+pdfplumber==0.10.3
+lxml==5.1.0
+fake-useragent==1.4.0
